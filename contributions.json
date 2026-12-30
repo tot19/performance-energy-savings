@@ -159,6 +159,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "emilk/egui#9415": {
+    "title": "Speed up tessellation of thin anti-aliased lines",
+    "pull_request": "https://github.com/emilk/egui/pull/9415",
+    "head_commit": "86aa16d5a7cda528c22171dfd02b2f0e1cae8a18",
+    "status": "draft",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "gofiber/fiber#5305": {
     "title": "🧹 chore: skip repeated target processing for redirects without captures",
     "pull_request": "https://github.com/gofiber/fiber/pull/5305",
