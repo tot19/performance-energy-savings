@@ -23,6 +23,7 @@ All linked proposals below come from other contributors. Follow each link for th
 | [Config File Validator #770](https://github.com/Boeing/config-file-validator/issues/770) | Formatting JSONC can move a value into a line comment and leave the file unreadable. | None verified |
 | [isort #2938](https://github.com/PyCQA/isort/issues/2938) | File discovery resolves paths twice during skip checks. | [#2942](https://github.com/PyCQA/isort/pull/2942) |
 | [kin-openapi #1555](https://github.com/getkin/kin-openapi/issues/1555) | Conversion to OpenAPI 3 makes a required upload optional. | [#1557](https://github.com/getkin/kin-openapi/pull/1557) |
+| [kin-openapi #1561](https://github.com/getkin/kin-openapi/issues/1561) | Request validation writes an object filter default in Go map syntax or skips it when another query parameter is present. | None verified |
 | [Lip Gloss #838](https://github.com/charmbracelet/lipgloss/issues/838) | Filtered tables scan from the first row for every cell. | [#841](https://github.com/charmbracelet/lipgloss/pull/841) |
 | [rueidis #1117](https://github.com/redis/rueidis/issues/1117) | Cached GET and MGET can confuse nil and WRONGTYPE for a hash. | None verified |
 | [tox #4862](https://github.com/tox-dev/tox/issues/4862) | Adding a dependency group can break an earlier version constraint. | [#4863](https://github.com/tox-dev/tox/pull/4863) |
