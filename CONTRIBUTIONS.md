@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**39 contributions across 21 projects** · 7 merged · 26 open for review · 5 drafts · 1 closed without merging
+**40 contributions across 22 projects** · 7 merged · 27 open for review · 5 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -32,6 +32,7 @@ This register includes regression tests, accessibility improvements and other wo
 | hslee16/Archy | [#2098: perf(simulate): reuse the CLI scan for module moves](https://github.com/hslee16/Archy/pull/2098) | merged | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | unverified |
 | less/less.js | [#4595: perf: avoid splitting the source prefix for every source map entry](https://github.com/less/less.js/pull/4595) | open | Awaiting merge | unverified |
 | less/less.js | [#4596: fix: preserve selector locations in source maps for nested media queries](https://github.com/less/less.js/pull/4596) | open | Awaiting merge | unverified |
+| maciejhirsz/logos | [#593: Benchmark lexer context switches in interpolated strings](https://github.com/maciejhirsz/logos/pull/593) | open | Awaiting merge | unverified |
 | markedjs/marked | [#4597: perf: skip reference checks for text without an opening bracket](https://github.com/markedjs/marked/pull/4597) | open | Awaiting merge | unverified |
 | markedjs/marked | [#4617: perf: skip repeated padding checks in table cells](https://github.com/markedjs/marked/pull/4617) | open | Awaiting merge | unverified |
 | markedjs/marked | [#4629: perf: skip the multiline search for simple backtick fences](https://github.com/markedjs/marked/pull/4629) | open | Awaiting merge | unverified |

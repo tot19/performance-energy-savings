@@ -338,6 +338,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "maciejhirsz/logos#593": {
+    "title": "Benchmark lexer context switches in interpolated strings",
+    "pull_request": "https://github.com/maciejhirsz/logos/pull/593",
+    "head_commit": "bb899a95321dd230f42665d6eda11fb115aa1069",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "markedjs/marked#4597": {
     "title": "perf: skip reference checks for text without an opening bracket",
     "pull_request": "https://github.com/markedjs/marked/pull/4597",
