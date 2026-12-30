@@ -487,5 +487,14 @@
     "merge_commit": null,
     "release": null,
     "deployment": "unverified"
+  },
+  "sveltejs/language-tools#3386": {
+    "title": "test: measure in-script completions in the TypeScript performance suite",
+    "pull_request": "https://github.com/sveltejs/language-tools/pull/3386",
+    "head_commit": "027c4931e932eb6848c4c25779c4d5187f23dd9f",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
   }
 }

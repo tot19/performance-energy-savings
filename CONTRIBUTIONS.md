@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**40 contributions across 22 projects** · 7 merged · 27 open for review · 5 drafts · 1 closed without merging
+**41 contributions across 22 projects** · 7 merged · 28 open for review · 5 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -48,3 +48,4 @@ This register includes regression tests, accessibility improvements and other wo
 | sharkdp/bat | [#4403: Skip word-break scanning for printable ASCII lines that fit](https://github.com/sharkdp/bat/pull/4403) | open | Awaiting merge | unverified |
 | sveltejs/language-tools | [#3381: feat: offer `$state` quick fixes for `non_reactive_update`](https://github.com/sveltejs/language-tools/pull/3381) | open | Awaiting merge | unverified |
 | sveltejs/language-tools | [#3382: feat(svelte-check): support --preserve-watch-output](https://github.com/sveltejs/language-tools/pull/3382) | open | Awaiting merge | unverified |
+| sveltejs/language-tools | [#3386: test: measure in-script completions in the TypeScript performance suite](https://github.com/sveltejs/language-tools/pull/3386) | open | Awaiting merge | unverified |
