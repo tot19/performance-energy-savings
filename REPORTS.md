@@ -29,3 +29,7 @@ All linked proposals below come from other contributors. Follow each link for th
 | [rueidis #1117](https://github.com/redis/rueidis/issues/1117) | Cached GET and MGET can confuse nil and WRONGTYPE for a hash. | None verified |
 | [tox #4862](https://github.com/tox-dev/tox/issues/4862) | Adding a dependency group can break an earlier version constraint. | [#4863](https://github.com/tox-dev/tox/pull/4863) |
 | [zerolog #894](https://github.com/rs/zerolog/issues/894) | Logging an array of objects allocates memory for each element. | [#895](https://github.com/rs/zerolog/pull/895) |
+
+## Work merged through a maintainer PR
+
+The coverage.py team closed [#2484](https://github.com/coveragepy/coveragepy/pull/2484) and [carried its three commits into #2488](https://github.com/coveragepy/coveragepy/pull/2488/commits). The maintainer added a revision and [merged the keyboard accessibility fix](https://github.com/coveragepy/coveragepy/commit/15ed32a17132486bd14c57bd00f2578348569333). The register counts #2484 as closed. The maintainer’s PR is excluded from submission and merge totals.

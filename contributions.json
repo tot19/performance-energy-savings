@@ -96,6 +96,15 @@
     },
     "deployment": "unverified"
   },
+  "cython/cython#8314": {
+    "title": "Reserve space for list comprehensions over a known range",
+    "pull_request": "https://github.com/cython/cython/pull/8314",
+    "head_commit": "553e6002c13a5abb3e5d8be8f801f4b1b3077c0b",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "danger/danger-js#1580": {
     "title": "Preserve nonzero subprocess exit codes when reporting failures",
     "pull_request": "https://github.com/danger/danger-js/pull/1580",

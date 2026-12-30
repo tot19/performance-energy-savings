@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**33 contributions across 20 projects** · 6 merged · 23 open for review · 3 drafts · 1 closed without merging
+**34 contributions across 21 projects** · 6 merged · 24 open for review · 3 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -16,6 +16,7 @@ This register includes regression tests, accessibility improvements and other wo
 | commitizen-tools/commitizen | [#2171: feat(changelog): support sorting entries by scope](https://github.com/commitizen-tools/commitizen/pull/2171) | open | Awaiting merge | unverified |
 | coveragepy/coveragepy | [#2484: Make the HTML report keyboard help toggle focusable](https://github.com/coveragepy/coveragepy/pull/2484) | closed | Closed | unverified |
 | coveragepy/coveragepy | [#2487: Expose coverage status on HTML line numbers for screen readers](https://github.com/coveragepy/coveragepy/pull/2487) | merged | Absent from [7.18.1](https://github.com/coveragepy/coveragepy/releases/tag/7.18.1) | unverified |
+| cython/cython | [#8314: Reserve space for list comprehensions over a known range](https://github.com/cython/cython/pull/8314) | open | Awaiting merge | unverified |
 | danger/danger-js | [#1580: Preserve nonzero subprocess exit codes when reporting failures](https://github.com/danger/danger-js/pull/1580) | open | Awaiting merge | unverified |
 | danger/danger-js | [#1581: Use the reviewed Bitbucket Server head in the comment footer](https://github.com/danger/danger-js/pull/1581) | open | Awaiting merge | unverified |
 | editorconfig-checker/editorconfig-checker | [#691: feat: add JUnit XML reports for checked files](https://github.com/editorconfig-checker/editorconfig-checker/pull/691) | open | Awaiting merge | unverified |
