@@ -76,7 +76,7 @@
     "title": "Make the HTML report keyboard help toggle focusable",
     "pull_request": "https://github.com/coveragepy/coveragepy/pull/2484",
     "head_commit": "3d6acd543d49d9dbe6a39d373cab376c1fa51b02",
-    "status": "open",
+    "status": "closed",
     "merge_commit": null,
     "release": null,
     "deployment": "unverified"
