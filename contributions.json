@@ -105,6 +105,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "cython/cython#8315": {
+    "title": "Convert only the selected elements of numeric C++ vector slices",
+    "pull_request": "https://github.com/cython/cython/pull/8315",
+    "head_commit": "019038486e8f019c68d94d45b39af0ff23732f21",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "danger/danger-js#1580": {
     "title": "Preserve nonzero subprocess exit codes when reporting failures",
     "pull_request": "https://github.com/danger/danger-js/pull/1580",
