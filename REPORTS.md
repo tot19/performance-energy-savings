@@ -20,6 +20,7 @@ All linked proposals below come from other contributors. Follow each link for th
 |---|---|---|
 | [ARA #692](https://codeberg.org/ansible-community/ara/issues/692) | The latest hosts API runs nine extra SQL queries per host. | None verified |
 | [Bubbles #1174](https://github.com/charmbracelet/bubbles/issues/1174) | Scrolling scans every search match for each visible line. | [#1175](https://github.com/charmbracelet/bubbles/pull/1175) |
+| [Config File Validator #770](https://github.com/Boeing/config-file-validator/issues/770) | Formatting JSONC can move a value into a line comment and leave the file unreadable. | None verified |
 | [isort #2938](https://github.com/PyCQA/isort/issues/2938) | File discovery resolves paths twice during skip checks. | [#2942](https://github.com/PyCQA/isort/pull/2942) |
 | [kin-openapi #1555](https://github.com/getkin/kin-openapi/issues/1555) | Conversion to OpenAPI 3 makes a required upload optional. | [#1557](https://github.com/getkin/kin-openapi/pull/1557) |
 | [Lip Gloss #838](https://github.com/charmbracelet/lipgloss/issues/838) | Filtered tables scan from the first row for every cell. | [#841](https://github.com/charmbracelet/lipgloss/pull/841) |
