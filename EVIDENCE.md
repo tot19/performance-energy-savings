@@ -1,0 +1,17 @@
+# Impact and benchmarks
+
+[Overview](README.md) · [Impact data](impact.json) · [How we measure](METHOD.md) · [Release checks](RELEASES.md)
+
+**0 MWh credited · Actual savings unknown**
+
+We have workload measurements for 4 merged changes and verified release inclusion for 2 changes. Deployment, execution frequency and net electricity use remain unverified. Modeled potential and metered net savings are both unknown.
+
+Each link leads to the upstream measurements. Times are medians for the same operation before and after the change. A negative change means the operation used less CPU time.
+
+| Source | Workload | CPU time | Pairs | Limits and controls |
+|---|---|---|---:|---|
+| [ast-grep #3247](https://github.com/ast-grep/ast-grep/pull/3247) | Query over pre-parsed TypeScript compiler sources | 300.6 → 249.6 ms (−17.0%) | 50 | CLI results including parsing were inconclusive. |
+| [govex #478](https://github.com/govex-go/govex/pull/478) | Website CLI check, 37 files | 149.86 → 72.95 ms (−51.3%) | 28 | Includes startup and exit. The invalid one-file control showed no reliable change. |
+| [govex #478](https://github.com/govex-go/govex/pull/478) | Icons CLI check, 2,200 files | 5,136.28 → 3,850.66 ms (−25.0%) | 28 | Includes startup and exit. Retained heap was not measured. |
+| [Archy #2097](https://github.com/hslee16/Archy/pull/2097) | Django 5.2.9 CLI check with contracts | 8.949 → 5.072 s (−43.33%) | 12 | Standalone control timings varied on a shared host. |
+| [Archy #2098](https://github.com/hslee16/Archy/pull/2098) | Django CLI module move | 12.216 → 8.36 s (−31.57%) | 10 | Add-only calls may cost slightly more. No MCP speedup established. |

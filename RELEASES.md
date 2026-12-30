@@ -1,0 +1,14 @@
+# Release checks
+
+[Overview](README.md) · [Exact commits and source links](contributions.json) · [Methodology](METHOD.md)
+
+Each comparison starts at the merge commit and ends at the commit for the named release. Check the history for reversions and backports. An absence applies only to the checked tag. Inclusion establishes availability. Installed versions and actual usage remain unknown.
+
+| Change | Checked release | Result | Evidence |
+|---|---|---|---|
+| [ast-grep #3247](https://github.com/ast-grep/ast-grep/pull/3247) | [0.51.4](https://github.com/ast-grep/ast-grep/releases/tag/0.51.4) | Absent | [Compare commits](https://github.com/ast-grep/ast-grep/compare/bd835565ba716f1de0648c8c3c938fbc6460028b...b4e26d34ab208745f5af446b287c6939d6c59b9c) |
+| [govex #478](https://github.com/govex-go/govex/pull/478) | [v0.4.0](https://github.com/govex-go/govex/releases/tag/v0.4.0) | Absent | [Compare commits](https://github.com/govex-go/govex/compare/a05a93af047c3aadc70aadaf9d7f55ce25e660c6...b0a7d85d983753d688dd6ff46bac640399fa1c8e) |
+| [Archy #2097](https://github.com/hslee16/Archy/pull/2097) | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | Included | [Compare commits](https://github.com/hslee16/Archy/compare/f770bd856486b0d8da05e7a4a48dab7d29dec7c6...04a3d6a169d93a470f2709c049c83cc5e38d681a) |
+| [Archy #2098](https://github.com/hslee16/Archy/pull/2098) | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | Included | [Compare commits](https://github.com/hslee16/Archy/compare/2615a188141f92c6be42636d2680a56499d490fa...04a3d6a169d93a470f2709c049c83cc5e38d681a) |
+
+[Package provenance and file digests →](PACKAGES.md)
