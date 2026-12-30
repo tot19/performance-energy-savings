@@ -1,0 +1,9 @@
+{
+  "verified_realized_electricity_savings_credited_mwh": 0,
+  "realized_electricity_savings_mwh": null,
+  "evidence_status": "Insufficient evidence to credit savings. Actual net electricity savings are unknown.",
+  "deployment_and_workload_use": "unverified",
+  "merged_changes_with_workload_measurements": 4,
+  "changes_in_verified_releases": 2,
+  "evidence": "contributions.json"
+}

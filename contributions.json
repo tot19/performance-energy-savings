@@ -1,0 +1,305 @@
+{
+  "ast-grep/ast-grep#3247": {
+    "title": "perf(config): skip stopBy checks and recursion on leaves in has",
+    "pull_request": "https://github.com/ast-grep/ast-grep/pull/3247",
+    "status": "merged",
+    "merge_commit": "bd835565ba716f1de0648c8c3c938fbc6460028b",
+    "release": {
+      "tag": "0.51.4",
+      "included": false,
+      "url": "https://github.com/ast-grep/ast-grep/releases/tag/0.51.4",
+      "tag_commit": "b4e26d34ab208745f5af446b287c6939d6c59b9c",
+      "comparison": "https://github.com/ast-grep/ast-grep/compare/bd835565ba716f1de0648c8c3c938fbc6460028b...b4e26d34ab208745f5af446b287c6939d6c59b9c"
+    },
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "Query over pre-parsed TypeScript compiler sources",
+        "measured_pairs": 50,
+        "median_cpu_time": {
+          "unit": "ms",
+          "before": 300.6,
+          "after": 249.6,
+          "reduction_percent": 17.0
+        },
+        "limitations": "CLI results including parsing were inconclusive."
+      }
+    ]
+  },
+  "ast-grep/ast-grep#3250": {
+    "title": "perf(core): borrow the empty capture environment during find",
+    "pull_request": "https://github.com/ast-grep/ast-grep/pull/3250",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "ast-grep/ast-grep#3255": {
+    "title": "perf(config): stop nthChild scans once the position is decided",
+    "pull_request": "https://github.com/ast-grep/ast-grep/pull/3255",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "avajs/ava#3548": {
+    "title": "Make the watch mode delay after file changes configurable",
+    "pull_request": "https://github.com/avajs/ava/pull/3548",
+    "status": "draft",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "avajs/ava#3550": {
+    "title": "Allow snapshotDir to select a directory per test file",
+    "pull_request": "https://github.com/avajs/ava/pull/3550",
+    "status": "draft",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "commitizen-tools/commitizen#2171": {
+    "title": "feat(changelog): support sorting entries by scope",
+    "pull_request": "https://github.com/commitizen-tools/commitizen/pull/2171",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "coveragepy/coveragepy#2484": {
+    "title": "Make the HTML report keyboard help toggle focusable",
+    "pull_request": "https://github.com/coveragepy/coveragepy/pull/2484",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "danger/danger-js#1580": {
+    "title": "Preserve nonzero subprocess exit codes when reporting failures",
+    "pull_request": "https://github.com/danger/danger-js/pull/1580",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "danger/danger-js#1581": {
+    "title": "Use the reviewed Bitbucket Server head in the comment footer",
+    "pull_request": "https://github.com/danger/danger-js/pull/1581",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "gofiber/fiber#5305": {
+    "title": "🧹 chore: skip repeated target processing for redirects without captures",
+    "pull_request": "https://github.com/gofiber/fiber/pull/5305",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "govex-go/govex#478": {
+    "title": "perf(cli): skip formatting discarded Go in govex check",
+    "pull_request": "https://github.com/govex-go/govex/pull/478",
+    "status": "merged",
+    "merge_commit": "a05a93af047c3aadc70aadaf9d7f55ce25e660c6",
+    "release": {
+      "tag": "v0.4.0",
+      "included": false,
+      "url": "https://github.com/govex-go/govex/releases/tag/v0.4.0",
+      "tag_commit": "b0a7d85d983753d688dd6ff46bac640399fa1c8e",
+      "comparison": "https://github.com/govex-go/govex/compare/a05a93af047c3aadc70aadaf9d7f55ce25e660c6...b0a7d85d983753d688dd6ff46bac640399fa1c8e"
+    },
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "Website CLI check, 37 files",
+        "measured_pairs": 28,
+        "median_cpu_time": {
+          "unit": "ms",
+          "before": 149.86,
+          "after": 72.95,
+          "reduction_percent": 51.3
+        },
+        "limitations": "Includes startup and exit. The invalid one-file control showed no reliable change."
+      },
+      {
+        "workload": "Icons CLI check, 2,200 files",
+        "measured_pairs": 28,
+        "median_cpu_time": {
+          "unit": "ms",
+          "before": 5136.28,
+          "after": 3850.66,
+          "reduction_percent": 25.0
+        },
+        "limitations": "Includes startup and exit. Retained heap was not measured."
+      }
+    ]
+  },
+  "hslee16/Archy#2097": {
+    "title": "perf(check): reuse the layer graph for derived contracts",
+    "pull_request": "https://github.com/hslee16/Archy/pull/2097",
+    "status": "merged",
+    "merge_commit": "f770bd856486b0d8da05e7a4a48dab7d29dec7c6",
+    "release": {
+      "tag": "v0.73.0",
+      "included": true,
+      "url": "https://github.com/hslee16/Archy/releases/tag/v0.73.0",
+      "tag_commit": "04a3d6a169d93a470f2709c049c83cc5e38d681a",
+      "comparison": "https://github.com/hslee16/Archy/compare/f770bd856486b0d8da05e7a4a48dab7d29dec7c6...04a3d6a169d93a470f2709c049c83cc5e38d681a"
+    },
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "Django 5.2.9 CLI check with contracts",
+        "measured_pairs": 12,
+        "median_cpu_time": {
+          "unit": "s",
+          "before": 8.949,
+          "after": 5.072,
+          "reduction_percent": 43.33
+        },
+        "limitations": "Standalone control timings varied on a shared host."
+      }
+    ]
+  },
+  "hslee16/Archy#2098": {
+    "title": "perf(simulate): reuse the CLI scan for module moves",
+    "pull_request": "https://github.com/hslee16/Archy/pull/2098",
+    "status": "merged",
+    "merge_commit": "2615a188141f92c6be42636d2680a56499d490fa",
+    "release": {
+      "tag": "v0.73.0",
+      "included": true,
+      "url": "https://github.com/hslee16/Archy/releases/tag/v0.73.0",
+      "tag_commit": "04a3d6a169d93a470f2709c049c83cc5e38d681a",
+      "comparison": "https://github.com/hslee16/Archy/compare/2615a188141f92c6be42636d2680a56499d490fa...04a3d6a169d93a470f2709c049c83cc5e38d681a"
+    },
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "Django CLI module move",
+        "measured_pairs": 10,
+        "median_cpu_time": {
+          "unit": "s",
+          "before": 12.216,
+          "after": 8.36,
+          "reduction_percent": 31.57
+        },
+        "limitations": "Add-only calls may cost slightly more. No MCP speedup established."
+      }
+    ]
+  },
+  "less/less.js#4595": {
+    "title": "perf: avoid splitting the source prefix for every source map entry",
+    "pull_request": "https://github.com/less/less.js/pull/4595",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "less/less.js#4596": {
+    "title": "fix: preserve selector locations in source maps for nested media queries",
+    "pull_request": "https://github.com/less/less.js/pull/4596",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "markedjs/marked#4597": {
+    "title": "perf: skip reference checks for text without an opening bracket",
+    "pull_request": "https://github.com/markedjs/marked/pull/4597",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "markedjs/marked#4617": {
+    "title": "perf: skip repeated padding checks in table cells",
+    "pull_request": "https://github.com/markedjs/marked/pull/4617",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "Myriad-Dreamin/tinymist#2830": {
+    "title": "feat(textmate): highlight Typst term lists",
+    "pull_request": "https://github.com/Myriad-Dreamin/tinymist/pull/2830",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "neul-labs/fast-litellm#160": {
+    "title": "fix: preserve component names in performance CSV exports",
+    "pull_request": "https://github.com/neul-labs/fast-litellm/pull/160",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "prettier/prettier#20924": {
+    "title": "Split Markdown text on whitespace and CJK characters in one pass",
+    "pull_request": "https://github.com/prettier/prettier/pull/20924",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "prettier/prettier#20926": {
+    "title": "Avoid redundant child and sibling lookups in the HTML printer",
+    "pull_request": "https://github.com/prettier/prettier/pull/20926",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "prettier/prettier#20927": {
+    "title": "Skip PostCSS metadata when calculating CSS source locations",
+    "pull_request": "https://github.com/prettier/prettier/pull/20927",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "psf/black#6012": {
+    "title": "Test root-anchored force-exclude when formatting a nested package",
+    "pull_request": "https://github.com/psf/black/pull/6012",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "reviewdog/reviewdog#3088": {
+    "title": "cli: exit with code 2 for invalid reporter, format, and diff options",
+    "pull_request": "https://github.com/reviewdog/reviewdog/pull/3088",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "sharkdp/bat#4373": {
+    "title": "Speed up escape sequence searches in long ASCII text",
+    "pull_request": "https://github.com/sharkdp/bat/pull/4373",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "sveltejs/language-tools#3381": {
+    "title": "feat: offer `$state` quick fixes for `non_reactive_update`",
+    "pull_request": "https://github.com/sveltejs/language-tools/pull/3381",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "sveltejs/language-tools#3382": {
+    "title": "feat(svelte-check): support --preserve-watch-output",
+    "pull_request": "https://github.com/sveltejs/language-tools/pull/3382",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  }
+}
