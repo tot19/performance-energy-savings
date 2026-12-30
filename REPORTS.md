@@ -32,4 +32,4 @@ All linked proposals below come from other contributors. Follow each link for th
 
 ## Work merged through a maintainer PR
 
-The coverage.py team closed [#2484](https://github.com/coveragepy/coveragepy/pull/2484) and [carried its three commits into #2488](https://github.com/coveragepy/coveragepy/pull/2488/commits). The maintainer added a revision and [merged the keyboard accessibility fix](https://github.com/coveragepy/coveragepy/commit/15ed32a17132486bd14c57bd00f2578348569333). The register counts #2484 as closed. The maintainer’s PR is excluded from submission and merge totals.
+The coverage.py team closed [#2484](https://github.com/coveragepy/coveragepy/pull/2484) and [carried its three commits](https://github.com/coveragepy/coveragepy/pull/2488/commits) into [the maintainer’s replacement, #2488](https://github.com/coveragepy/coveragepy/pull/2488). The maintainer added a revision and [merged the keyboard accessibility fix](https://github.com/coveragepy/coveragepy/commit/15ed32a17132486bd14c57bd00f2578348569333). The register counts #2484 as closed. The maintainer’s PR is excluded from submission and merge totals.

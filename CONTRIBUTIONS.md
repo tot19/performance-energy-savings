@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**37 contributions across 21 projects** · 6 merged · 25 open for review · 5 drafts · 1 closed without merging
+**38 contributions across 21 projects** · 7 merged · 25 open for review · 5 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -26,7 +26,7 @@ This register includes regression tests, accessibility improvements and other wo
 | emilk/egui | [#9414: Skip mesh bounds scans when the first vertex is inside the clip rectangle](https://github.com/emilk/egui/pull/9414) | draft | Awaiting merge | unverified |
 | emilk/egui | [#9415: Speed up tessellation of thin anti-aliased lines](https://github.com/emilk/egui/pull/9415) | draft | Awaiting merge | unverified |
 | emilk/egui | [#9416: Skip edge normalization for axis-aligned rectangles with square corners](https://github.com/emilk/egui/pull/9416) | draft | Awaiting merge | unverified |
-| gofiber/fiber | [#5305: 🧹 chore: skip repeated target processing for redirects without captures](https://github.com/gofiber/fiber/pull/5305) | open | Awaiting merge | unverified |
+| gofiber/fiber | [#5305: 🧹 chore: skip repeated target processing for redirects without captures](https://github.com/gofiber/fiber/pull/5305) | merged | Absent from [v3.8.0](https://github.com/gofiber/fiber/releases/tag/v3.8.0) | unverified |
 | govex-go/govex | [#478: perf(cli): skip formatting discarded Go in govex check](https://github.com/govex-go/govex/pull/478) | merged | Absent from [v0.4.0](https://github.com/govex-go/govex/releases/tag/v0.4.0) | unverified |
 | hslee16/Archy | [#2097: perf(check): reuse the layer graph for derived contracts](https://github.com/hslee16/Archy/pull/2097) | merged | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | unverified |
 | hslee16/Archy | [#2098: perf(simulate): reuse the CLI scan for module moves](https://github.com/hslee16/Archy/pull/2098) | merged | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | unverified |
@@ -34,6 +34,7 @@ This register includes regression tests, accessibility improvements and other wo
 | less/less.js | [#4596: fix: preserve selector locations in source maps for nested media queries](https://github.com/less/less.js/pull/4596) | open | Awaiting merge | unverified |
 | markedjs/marked | [#4597: perf: skip reference checks for text without an opening bracket](https://github.com/markedjs/marked/pull/4597) | open | Awaiting merge | unverified |
 | markedjs/marked | [#4617: perf: skip repeated padding checks in table cells](https://github.com/markedjs/marked/pull/4617) | open | Awaiting merge | unverified |
+| markedjs/marked | [#4629: perf: skip the multiline search for simple backtick fences](https://github.com/markedjs/marked/pull/4629) | open | Awaiting merge | unverified |
 | Myriad-Dreamin/tinymist | [#2830: feat(textmate): highlight Typst term lists](https://github.com/Myriad-Dreamin/tinymist/pull/2830) | open | Awaiting merge | unverified |
 | neul-labs/fast-litellm | [#160: fix: preserve component names in performance CSV exports](https://github.com/neul-labs/fast-litellm/pull/160) | open | Awaiting merge | unverified |
 | prettier/prettier | [#20924: Split Markdown text on whitespace and CJK characters in one pass](https://github.com/prettier/prettier/pull/20924) | open | Awaiting merge | unverified |

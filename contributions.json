@@ -190,10 +190,40 @@
     "title": "🧹 chore: skip repeated target processing for redirects without captures",
     "pull_request": "https://github.com/gofiber/fiber/pull/5305",
     "head_commit": "efb5b719c2229e48b8c7a23013da47346f954af4",
-    "status": "open",
-    "merge_commit": null,
-    "release": null,
-    "deployment": "unverified"
+    "status": "merged",
+    "merge_commit": "4664e600d0bbd22bdccc25d7994b8063c986bb4f",
+    "release": {
+      "tag": "v3.8.0",
+      "included": false,
+      "url": "https://github.com/gofiber/fiber/releases/tag/v3.8.0",
+      "tag_commit": "21e75bb1ddac05b2b0988fd5edb44af001d14ca5",
+      "comparison": "https://github.com/gofiber/fiber/compare/4664e600d0bbd22bdccc25d7994b8063c986bb4f...21e75bb1ddac05b2b0988fd5edb44af001d14ca5"
+    },
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "Fixed redirect handler, /map to /static/map.html",
+        "measured_pairs": 32,
+        "median_cpu_time": {
+          "unit": "ns",
+          "before": 1006.1,
+          "after": 781.9,
+          "reduction_percent": 22.3
+        },
+        "limitations": "Two fewer allocations per call. Including in-memory HTTP processing, elapsed time fell 7.6%."
+      },
+      {
+        "workload": "Fixed redirect handler, / to /meta",
+        "measured_pairs": 32,
+        "median_cpu_time": {
+          "unit": "ns",
+          "before": 950.0,
+          "after": 717.3,
+          "reduction_percent": 24.5
+        },
+        "limitations": "In-memory HTTP elapsed time fell 7.8%. Wildcard redirects may cost slightly more."
+      }
+    ]
   },
   "govex-go/govex#478": {
     "title": "perf(cli): skip formatting discarded Go in govex check",
@@ -321,6 +351,15 @@
     "title": "perf: skip repeated padding checks in table cells",
     "pull_request": "https://github.com/markedjs/marked/pull/4617",
     "head_commit": "43da2063c7f82bda2d35235b1fb6a6090a3fdc7e",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "markedjs/marked#4629": {
+    "title": "perf: skip the multiline search for simple backtick fences",
+    "pull_request": "https://github.com/markedjs/marked/pull/4629",
+    "head_commit": "e70dac22bb1b5c14269f8a27ddef88883a20c474",
     "status": "open",
     "merge_commit": null,
     "release": null,
