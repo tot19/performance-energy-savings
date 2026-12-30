@@ -17,6 +17,15 @@ Reduce unnecessary computation, allocations and data movement in widely used ope
 
 Net electricity savings are the primary measure of success. The [impact summary](impact.json) records the amount credited separately from actual savings, which remain unknown. The [machine-readable register](contributions.json) links each change to its upstream evidence, including exact merge commits and release comparisons where available.
 
+### Archy package provenance
+
+[PyPI’s publication records for Archy 0.73.0](https://pypi.org/project/archy/0.73.0/#files) link both packages to [the release commit](https://github.com/hslee16/Archy/commit/04a3d6a169d93a470f2709c049c83cc5e38d681a) containing #2097 and #2098. They establish which files were published. Installation and workload frequency remain unknown.
+
+| File | SHA-256 |
+|---|---|
+| [Wheel](https://pypi.org/integrity/archy/0.73.0/archy-0.73.0-py3-none-any.whl/provenance) | `2ccda1a6d7a8d00c0f893c6285da88e0c5b11370e42fd0186697fcb1406269c0` |
+| [Source distribution](https://pypi.org/integrity/archy/0.73.0/archy-0.73.0.tar.gz/provenance) | `46e56cc2c5695bbaed148659c1b6ce1c37edb09cccf06d4a99be7c24ae6b8946` |
+
 ## Selected merged performance results
 
 These measurements come from the linked pull requests. Each row compares median CPU time for the same workload before and after the change.
@@ -34,10 +43,10 @@ These counts describe work in progress. They carry no electricity credit.
 
 | Metric | Verified count |
 |---|---:|
-| Contributions submitted | 27 |
+| Contributions submitted | 28 |
 | Upstream projects | 17 |
 | Merged | 4 |
-| Open for review | 21 |
+| Open for review | 22 |
 | Draft | 2 |
 
 ## Contribution register
@@ -53,6 +62,7 @@ The register includes every submission in this effort, including regression test
 | avajs/ava | [#3550: Allow snapshotDir to select a directory per test file](https://github.com/avajs/ava/pull/3550) | draft | Awaiting merge | unverified |
 | commitizen-tools/commitizen | [#2171: feat(changelog): support sorting entries by scope](https://github.com/commitizen-tools/commitizen/pull/2171) | open | Awaiting merge | unverified |
 | coveragepy/coveragepy | [#2484: Make the HTML report keyboard help toggle focusable](https://github.com/coveragepy/coveragepy/pull/2484) | open | Awaiting merge | unverified |
+| coveragepy/coveragepy | [#2487: Expose coverage status on HTML line numbers for screen readers](https://github.com/coveragepy/coveragepy/pull/2487) | open | Awaiting merge | unverified |
 | danger/danger-js | [#1580: Preserve nonzero subprocess exit codes when reporting failures](https://github.com/danger/danger-js/pull/1580) | open | Awaiting merge | unverified |
 | danger/danger-js | [#1581: Use the reviewed Bitbucket Server head in the comment footer](https://github.com/danger/danger-js/pull/1581) | open | Awaiting merge | unverified |
 | gofiber/fiber | [#5305: 🧹 chore: skip repeated target processing for redirects without captures](https://github.com/gofiber/fiber/pull/5305) | open | Awaiting merge | unverified |

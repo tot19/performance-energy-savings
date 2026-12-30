@@ -2,6 +2,7 @@
   "ast-grep/ast-grep#3247": {
     "title": "perf(config): skip stopBy checks and recursion on leaves in has",
     "pull_request": "https://github.com/ast-grep/ast-grep/pull/3247",
+    "head_commit": "f57e1e4b36b019777de48a03c2cef9ce781bc819",
     "status": "merged",
     "merge_commit": "bd835565ba716f1de0648c8c3c938fbc6460028b",
     "release": {
@@ -29,6 +30,7 @@
   "ast-grep/ast-grep#3250": {
     "title": "perf(core): borrow the empty capture environment during find",
     "pull_request": "https://github.com/ast-grep/ast-grep/pull/3250",
+    "head_commit": "8176ebd26e2e83345cc5a2a1188474b4f98909f2",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -37,6 +39,7 @@
   "ast-grep/ast-grep#3255": {
     "title": "perf(config): stop nthChild scans once the position is decided",
     "pull_request": "https://github.com/ast-grep/ast-grep/pull/3255",
+    "head_commit": "c8a20741b45097e2d8bc09192692527bbf45025a",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -45,6 +48,7 @@
   "avajs/ava#3548": {
     "title": "Make the watch mode delay after file changes configurable",
     "pull_request": "https://github.com/avajs/ava/pull/3548",
+    "head_commit": "7286abdec029a443b74dee57f4b020ef18ed93ff",
     "status": "draft",
     "merge_commit": null,
     "release": null,
@@ -53,6 +57,7 @@
   "avajs/ava#3550": {
     "title": "Allow snapshotDir to select a directory per test file",
     "pull_request": "https://github.com/avajs/ava/pull/3550",
+    "head_commit": "23691bb70dd0197e792b12cdd72f67b651727f30",
     "status": "draft",
     "merge_commit": null,
     "release": null,
@@ -61,6 +66,7 @@
   "commitizen-tools/commitizen#2171": {
     "title": "feat(changelog): support sorting entries by scope",
     "pull_request": "https://github.com/commitizen-tools/commitizen/pull/2171",
+    "head_commit": "078ee9882e1565d1f0eb9991b421a8ac96c50cb5",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -69,6 +75,16 @@
   "coveragepy/coveragepy#2484": {
     "title": "Make the HTML report keyboard help toggle focusable",
     "pull_request": "https://github.com/coveragepy/coveragepy/pull/2484",
+    "head_commit": "3d6acd543d49d9dbe6a39d373cab376c1fa51b02",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "coveragepy/coveragepy#2487": {
+    "title": "Expose coverage status on HTML line numbers for screen readers",
+    "pull_request": "https://github.com/coveragepy/coveragepy/pull/2487",
+    "head_commit": "5c69f2649440a1a328f143b4c26b5add4b29be29",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -77,6 +93,7 @@
   "danger/danger-js#1580": {
     "title": "Preserve nonzero subprocess exit codes when reporting failures",
     "pull_request": "https://github.com/danger/danger-js/pull/1580",
+    "head_commit": "f7b5f2e893187ae4459d5d7421fc166a8e581c83",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -85,6 +102,7 @@
   "danger/danger-js#1581": {
     "title": "Use the reviewed Bitbucket Server head in the comment footer",
     "pull_request": "https://github.com/danger/danger-js/pull/1581",
+    "head_commit": "4b5d725272e1bec212e5255aa3939ad3ab0d3b47",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -93,6 +111,7 @@
   "gofiber/fiber#5305": {
     "title": "🧹 chore: skip repeated target processing for redirects without captures",
     "pull_request": "https://github.com/gofiber/fiber/pull/5305",
+    "head_commit": "efb5b719c2229e48b8c7a23013da47346f954af4",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -101,6 +120,7 @@
   "govex-go/govex#478": {
     "title": "perf(cli): skip formatting discarded Go in govex check",
     "pull_request": "https://github.com/govex-go/govex/pull/478",
+    "head_commit": "bbaa243de96c1c0d571e249df6d0d68a11996c47",
     "status": "merged",
     "merge_commit": "a05a93af047c3aadc70aadaf9d7f55ce25e660c6",
     "release": {
@@ -139,6 +159,7 @@
   "hslee16/Archy#2097": {
     "title": "perf(check): reuse the layer graph for derived contracts",
     "pull_request": "https://github.com/hslee16/Archy/pull/2097",
+    "head_commit": "0d062a4baecd30758e32d98a9d04f498dc4aa852",
     "status": "merged",
     "merge_commit": "f770bd856486b0d8da05e7a4a48dab7d29dec7c6",
     "release": {
@@ -166,6 +187,7 @@
   "hslee16/Archy#2098": {
     "title": "perf(simulate): reuse the CLI scan for module moves",
     "pull_request": "https://github.com/hslee16/Archy/pull/2098",
+    "head_commit": "463781952feebb935af47b8edba61c47f0f8e684",
     "status": "merged",
     "merge_commit": "2615a188141f92c6be42636d2680a56499d490fa",
     "release": {
@@ -193,6 +215,7 @@
   "less/less.js#4595": {
     "title": "perf: avoid splitting the source prefix for every source map entry",
     "pull_request": "https://github.com/less/less.js/pull/4595",
+    "head_commit": "218df81b238841af86ba78926281077a63665e9c",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -201,6 +224,7 @@
   "less/less.js#4596": {
     "title": "fix: preserve selector locations in source maps for nested media queries",
     "pull_request": "https://github.com/less/less.js/pull/4596",
+    "head_commit": "090b6eff2806a2b5472d0a6b10e65e0916f5acab",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -209,6 +233,7 @@
   "markedjs/marked#4597": {
     "title": "perf: skip reference checks for text without an opening bracket",
     "pull_request": "https://github.com/markedjs/marked/pull/4597",
+    "head_commit": "04b9653693672aef9bd5bff8b556168ed3616193",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -217,6 +242,7 @@
   "markedjs/marked#4617": {
     "title": "perf: skip repeated padding checks in table cells",
     "pull_request": "https://github.com/markedjs/marked/pull/4617",
+    "head_commit": "43da2063c7f82bda2d35235b1fb6a6090a3fdc7e",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -225,6 +251,7 @@
   "Myriad-Dreamin/tinymist#2830": {
     "title": "feat(textmate): highlight Typst term lists",
     "pull_request": "https://github.com/Myriad-Dreamin/tinymist/pull/2830",
+    "head_commit": "273031ec1685951b120e1076ce1396877ca2a4c7",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -233,6 +260,7 @@
   "neul-labs/fast-litellm#160": {
     "title": "fix: preserve component names in performance CSV exports",
     "pull_request": "https://github.com/neul-labs/fast-litellm/pull/160",
+    "head_commit": "e0daa9595bb8b84d87f4367845b0ca859e9279f0",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -241,6 +269,7 @@
   "prettier/prettier#20924": {
     "title": "Split Markdown text on whitespace and CJK characters in one pass",
     "pull_request": "https://github.com/prettier/prettier/pull/20924",
+    "head_commit": "fbbbff905e86febb30ae0b5d7be1275a20dd1c0d",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -249,6 +278,7 @@
   "prettier/prettier#20926": {
     "title": "Avoid redundant child and sibling lookups in the HTML printer",
     "pull_request": "https://github.com/prettier/prettier/pull/20926",
+    "head_commit": "2f123a3f762d244a190a33742af5c5409f6bf396",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -257,6 +287,7 @@
   "prettier/prettier#20927": {
     "title": "Skip PostCSS metadata when calculating CSS source locations",
     "pull_request": "https://github.com/prettier/prettier/pull/20927",
+    "head_commit": "d2c85440f291f0f2cf54e9ced673173ddfbcf457",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -265,6 +296,7 @@
   "psf/black#6012": {
     "title": "Test root-anchored force-exclude when formatting a nested package",
     "pull_request": "https://github.com/psf/black/pull/6012",
+    "head_commit": "2f26b685ab0faf7880d6c5c50c48965caaaeae02",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -273,6 +305,7 @@
   "reviewdog/reviewdog#3088": {
     "title": "cli: exit with code 2 for invalid reporter, format, and diff options",
     "pull_request": "https://github.com/reviewdog/reviewdog/pull/3088",
+    "head_commit": "88c6d2910196681cf4988cbad4702855be96f13d",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -281,6 +314,7 @@
   "sharkdp/bat#4373": {
     "title": "Speed up escape sequence searches in long ASCII text",
     "pull_request": "https://github.com/sharkdp/bat/pull/4373",
+    "head_commit": "a2f9e947df52bac89180d60929b3e543a0709a67",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -289,6 +323,7 @@
   "sveltejs/language-tools#3381": {
     "title": "feat: offer `$state` quick fixes for `non_reactive_update`",
     "pull_request": "https://github.com/sveltejs/language-tools/pull/3381",
+    "head_commit": "056ede1d8599d42fb3aa8bc49ad625980123a7db",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -297,6 +332,7 @@
   "sveltejs/language-tools#3382": {
     "title": "feat(svelte-check): support --preserve-watch-output",
     "pull_request": "https://github.com/sveltejs/language-tools/pull/3382",
+    "head_commit": "441a1464dfce0068bd836498d99f729cedd9ede8",
     "status": "open",
     "merge_commit": null,
     "release": null,
