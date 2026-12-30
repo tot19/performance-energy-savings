@@ -126,6 +126,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "editorconfig-checker/editorconfig-checker#694": {
+    "title": "feat: check files with unstaged Git changes",
+    "pull_request": "https://github.com/editorconfig-checker/editorconfig-checker/pull/694",
+    "head_commit": "401755321a75d5bc3a03318fcab7d6e9f1358d58",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "gofiber/fiber#5305": {
     "title": "🧹 chore: skip repeated target processing for redirects without captures",
     "pull_request": "https://github.com/gofiber/fiber/pull/5305",
