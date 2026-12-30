@@ -269,7 +269,7 @@
   "neul-labs/fast-litellm#160": {
     "title": "fix: preserve component names in performance CSV exports",
     "pull_request": "https://github.com/neul-labs/fast-litellm/pull/160",
-    "head_commit": "e0daa9595bb8b84d87f4367845b0ca859e9279f0",
+    "head_commit": "a0b7629137fc1a1e6b9b8302e1fa4757d78e5d01",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -315,6 +315,15 @@
     "title": "cli: exit with code 2 for invalid reporter, format, and diff options",
     "pull_request": "https://github.com/reviewdog/reviewdog/pull/3088",
     "head_commit": "88c6d2910196681cf4988cbad4702855be96f13d",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
+  "rust-lang/cc-rs#2224": {
+    "title": "feat: explain missing target headers when cross-compiling with GCC",
+    "pull_request": "https://github.com/rust-lang/cc-rs/pull/2224",
+    "head_commit": "e9a6d87bbbcd83888460ce94d7b425d1e1a90cf5",
     "status": "open",
     "merge_commit": null,
     "release": null,

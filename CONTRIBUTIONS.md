@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**29 contributions across 18 projects** · 4 merged · 23 open for review · 2 drafts · 0 closed without merging
+**30 contributions across 19 projects** · 4 merged · 24 open for review · 2 drafts · 0 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -34,6 +34,7 @@ This register includes regression tests, accessibility improvements and other wo
 | prettier/prettier | [#20927: Skip PostCSS metadata when calculating CSS source locations](https://github.com/prettier/prettier/pull/20927) | open | Awaiting merge | unverified |
 | psf/black | [#6012: Test root-anchored force-exclude when formatting a nested package](https://github.com/psf/black/pull/6012) | open | Awaiting merge | unverified |
 | reviewdog/reviewdog | [#3088: cli: exit with code 2 for invalid reporter, format, and diff options](https://github.com/reviewdog/reviewdog/pull/3088) | open | Awaiting merge | unverified |
+| rust-lang/cc-rs | [#2224: feat: explain missing target headers when cross-compiling with GCC](https://github.com/rust-lang/cc-rs/pull/2224) | open | Awaiting merge | unverified |
 | sharkdp/bat | [#4373: Speed up escape sequence searches in long ASCII text](https://github.com/sharkdp/bat/pull/4373) | open | Awaiting merge | unverified |
 | sveltejs/language-tools | [#3381: feat: offer `$state` quick fixes for `non_reactive_update`](https://github.com/sveltejs/language-tools/pull/3381) | open | Awaiting merge | unverified |
 | sveltejs/language-tools | [#3382: feat(svelte-check): support --preserve-watch-output](https://github.com/sveltejs/language-tools/pull/3382) | open | Awaiting merge | unverified |
