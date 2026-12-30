@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**32 contributions across 19 projects** · 5 merged · 25 open for review · 2 drafts · 0 closed without merging
+**32 contributions across 19 projects** · 6 merged · 24 open for review · 2 drafts · 0 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -15,7 +15,7 @@ This register includes regression tests, accessibility improvements and other wo
 | avajs/ava | [#3550: Allow snapshotDir to select a directory per test file](https://github.com/avajs/ava/pull/3550) | draft | Awaiting merge | unverified |
 | commitizen-tools/commitizen | [#2171: feat(changelog): support sorting entries by scope](https://github.com/commitizen-tools/commitizen/pull/2171) | open | Awaiting merge | unverified |
 | coveragepy/coveragepy | [#2484: Make the HTML report keyboard help toggle focusable](https://github.com/coveragepy/coveragepy/pull/2484) | open | Awaiting merge | unverified |
-| coveragepy/coveragepy | [#2487: Expose coverage status on HTML line numbers for screen readers](https://github.com/coveragepy/coveragepy/pull/2487) | open | Awaiting merge | unverified |
+| coveragepy/coveragepy | [#2487: Expose coverage status on HTML line numbers for screen readers](https://github.com/coveragepy/coveragepy/pull/2487) | merged | Absent from [7.18.1](https://github.com/coveragepy/coveragepy/releases/tag/7.18.1) | unverified |
 | danger/danger-js | [#1580: Preserve nonzero subprocess exit codes when reporting failures](https://github.com/danger/danger-js/pull/1580) | open | Awaiting merge | unverified |
 | danger/danger-js | [#1581: Use the reviewed Bitbucket Server head in the comment footer](https://github.com/danger/danger-js/pull/1581) | open | Awaiting merge | unverified |
 | editorconfig-checker/editorconfig-checker | [#691: feat: add JUnit XML reports for checked files](https://github.com/editorconfig-checker/editorconfig-checker/pull/691) | open | Awaiting merge | unverified |

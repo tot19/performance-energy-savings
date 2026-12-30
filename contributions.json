@@ -85,9 +85,15 @@
     "title": "Expose coverage status on HTML line numbers for screen readers",
     "pull_request": "https://github.com/coveragepy/coveragepy/pull/2487",
     "head_commit": "5c69f2649440a1a328f143b4c26b5add4b29be29",
-    "status": "open",
-    "merge_commit": null,
-    "release": null,
+    "status": "merged",
+    "merge_commit": "0618cc30cd639749aa72bbe70bd4e86918d7725d",
+    "release": {
+      "tag": "7.18.1",
+      "included": false,
+      "url": "https://github.com/coveragepy/coveragepy/releases/tag/7.18.1",
+      "tag_commit": "5e23de7c3db27eaead6e140f96b8f6e6d4a3c6c7",
+      "comparison": "https://github.com/coveragepy/coveragepy/compare/0618cc30cd639749aa72bbe70bd4e86918d7725d...5e23de7c3db27eaead6e140f96b8f6e6d4a3c6c7"
+    },
     "deployment": "unverified"
   },
   "danger/danger-js#1580": {
@@ -111,7 +117,7 @@
   "editorconfig-checker/editorconfig-checker#691": {
     "title": "feat: add JUnit XML reports for checked files",
     "pull_request": "https://github.com/editorconfig-checker/editorconfig-checker/pull/691",
-    "head_commit": "bc81ed0ff3ada36aa30ba4e05c7d5a2110b7ddae",
+    "head_commit": "934a687b83da2ff3a5713c51ca976be9001c8d21",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -120,7 +126,7 @@
   "editorconfig-checker/editorconfig-checker#693": {
     "title": "feat: filter checked files with an Include pattern",
     "pull_request": "https://github.com/editorconfig-checker/editorconfig-checker/pull/693",
-    "head_commit": "57a24dfc15177e3e58d00fccbcfb4e650154b3b5",
+    "head_commit": "77192d54950bc83962ddf04ae97d616377699c0b",
     "status": "open",
     "merge_commit": null,
     "release": null,
@@ -129,7 +135,7 @@
   "editorconfig-checker/editorconfig-checker#694": {
     "title": "feat: check files with unstaged Git changes",
     "pull_request": "https://github.com/editorconfig-checker/editorconfig-checker/pull/694",
-    "head_commit": "401755321a75d5bc3a03318fcab7d6e9f1358d58",
+    "head_commit": "20f844ddd9370ee6ebd5bebcddac03890283e23c",
     "status": "open",
     "merge_commit": null,
     "release": null,
