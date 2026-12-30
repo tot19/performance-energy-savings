@@ -324,9 +324,15 @@
     "title": "feat: explain missing target headers when cross-compiling with GCC",
     "pull_request": "https://github.com/rust-lang/cc-rs/pull/2224",
     "head_commit": "ab7f75b6f7bfe5ebb69aceba415e8e9ea895e1cf",
-    "status": "open",
-    "merge_commit": null,
-    "release": null,
+    "status": "merged",
+    "merge_commit": "9d3d4f0d5fccbcb758fb7236843a9f26b0dc7f91",
+    "release": {
+      "tag": "cc-v1.16.0",
+      "included": false,
+      "url": "https://github.com/rust-lang/cc-rs/releases/tag/cc-v1.16.0",
+      "tag_commit": "1adf7d5ac5626081cfe141473eb9b4646e90dad7",
+      "comparison": "https://github.com/rust-lang/cc-rs/compare/9d3d4f0d5fccbcb758fb7236843a9f26b0dc7f91...1adf7d5ac5626081cfe141473eb9b4646e90dad7"
+    },
     "deployment": "unverified"
   },
   "sharkdp/bat#4373": {

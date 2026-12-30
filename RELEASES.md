@@ -10,5 +10,6 @@ Each comparison starts at the merge commit and ends at the commit for the named 
 | [govex #478](https://github.com/govex-go/govex/pull/478) | [v0.4.0](https://github.com/govex-go/govex/releases/tag/v0.4.0) | Absent | [Compare commits](https://github.com/govex-go/govex/compare/a05a93af047c3aadc70aadaf9d7f55ce25e660c6...b0a7d85d983753d688dd6ff46bac640399fa1c8e) |
 | [Archy #2097](https://github.com/hslee16/Archy/pull/2097) | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | Included | [Compare commits](https://github.com/hslee16/Archy/compare/f770bd856486b0d8da05e7a4a48dab7d29dec7c6...04a3d6a169d93a470f2709c049c83cc5e38d681a) |
 | [Archy #2098](https://github.com/hslee16/Archy/pull/2098) | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | Included | [Compare commits](https://github.com/hslee16/Archy/compare/2615a188141f92c6be42636d2680a56499d490fa...04a3d6a169d93a470f2709c049c83cc5e38d681a) |
+| [cc-rs #2224](https://github.com/rust-lang/cc-rs/pull/2224) | [cc-v1.16.0](https://github.com/rust-lang/cc-rs/releases/tag/cc-v1.16.0) | Absent | [Compare commits](https://github.com/rust-lang/cc-rs/compare/9d3d4f0d5fccbcb758fb7236843a9f26b0dc7f91...1adf7d5ac5626081cfe141473eb9b4646e90dad7) |
 
 [Package provenance and file digests →](PACKAGES.md)
