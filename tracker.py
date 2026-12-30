@@ -106,7 +106,7 @@ def diagram(measured, shipped):
     return "\n".join(parts + ["</g></svg>", ""])
 
 
-def render(records, packages=False):
+def render(records, packages=False, reports=False):
     validate(records)
     counts = Counter(item["status"] for item in records.values())
     projects = len({k.split("#")[0].lower() for k in records})
@@ -170,9 +170,10 @@ CPU time alone cannot tell us how much electricity a workload saved. [See contro
     activity += f" across {projects} project{'s' if projects != 1 else ''}"
     landing += f"\n[{activity}](CONTRIBUTIONS.md) · [Apache-2.0](LICENSE)\n"
     require(len(landing.split()) <= 350 and landing.count("\n## ") <= 2, "Overview too long")
+    reports_link = " · [Issue reports](REPORTS.md)" if reports else ""
     contributions = f"""# Contributions
 
-{HOME} · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md)
+{HOME} · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md){reports_link}
 
 **{activity}** · {counts['merged']} merged · {counts['open']} open for review · {counts['draft']} drafts · {counts['closed']} closed without merging
 
@@ -218,10 +219,14 @@ Each comparison starts at the merge commit and ends at the commit for the named 
 
 def update(root, check):
     data = (root / "contributions.json").read_text(encoding="utf-8")
-    pages = render(json.loads(data, object_pairs_hook=unique_object), (root / "PACKAGES.md").exists())
-    static = ("METHOD.md", "START.md", "PACKAGES.md")
+    pages = render(
+        json.loads(data, object_pairs_hook=unique_object),
+        packages=(root / "PACKAGES.md").is_file(),
+        reports=(root / "REPORTS.md").is_file(),
+    )
+    static = ("METHOD.md", "START.md", "PACKAGES.md", "REPORTS.md")
     for name in static:
-        if name != "PACKAGES.md" or (root / name).exists():
+        if name in TEMPLATE or (root / name).is_file():
             pages[name] = (root / name).read_text(encoding="utf-8")
     for name, body in pages.items():
         require(not (root / name).is_symlink(), f"Refusing symlink {name}")

@@ -1,0 +1,28 @@
+# Issue reports
+
+[Overview](README.md) · [Contributions](CONTRIBUTIONS.md) · [Methodology](METHOD.md)
+
+These reports describe reproducible problems. The linked pull requests identify who worked on each fix. Only [govex #478](https://github.com/govex-go/govex/pull/478) also appears in this tracker’s contribution count. Reports carry no electricity credit.
+
+## Merged fixes
+
+| Closed report | Problem | Fix |
+|---|---|---|
+| [govex #465](https://github.com/govex-go/govex/issues/465) | The checker formats Go code it discards. | [#478](https://github.com/govex-go/govex/pull/478) · This project |
+| [mcp-go #1669](https://github.com/mark3labs/mcp-go/issues/1669) | An empty cursor stops pagination early. | [#1683](https://github.com/mark3labs/mcp-go/pull/1683) · External contributor |
+| [oapi-codegen #2776](https://github.com/oapi-codegen/oapi-codegen/issues/2776) | Generated clients bind fallback headers to a response that declares none. | [#2777](https://github.com/oapi-codegen/oapi-codegen/pull/2777) · External contributor |
+
+## Open reports
+
+All linked proposals below come from other contributors. Follow each link for the current review status.
+
+| Report | Problem | Open proposal |
+|---|---|---|
+| [ARA #692](https://codeberg.org/ansible-community/ara/issues/692) | The latest hosts API runs nine extra SQL queries per host. | None verified |
+| [Bubbles #1174](https://github.com/charmbracelet/bubbles/issues/1174) | Scrolling scans every search match for each visible line. | [#1175](https://github.com/charmbracelet/bubbles/pull/1175) |
+| [isort #2938](https://github.com/PyCQA/isort/issues/2938) | File discovery resolves paths twice during skip checks. | [#2942](https://github.com/PyCQA/isort/pull/2942) |
+| [kin-openapi #1555](https://github.com/getkin/kin-openapi/issues/1555) | Conversion to OpenAPI 3 makes a required upload optional. | [#1557](https://github.com/getkin/kin-openapi/pull/1557) |
+| [Lip Gloss #838](https://github.com/charmbracelet/lipgloss/issues/838) | Filtered tables scan from the first row for every cell. | [#841](https://github.com/charmbracelet/lipgloss/pull/841) |
+| [rueidis #1117](https://github.com/redis/rueidis/issues/1117) | Cached GET and MGET can confuse nil and WRONGTYPE for a hash. | None verified |
+| [tox #4862](https://github.com/tox-dev/tox/issues/4862) | Adding a dependency group can break an earlier version constraint. | [#4863](https://github.com/tox-dev/tox/pull/4863) |
+| [zerolog #894](https://github.com/rs/zerolog/issues/894) | Logging an array of objects allocates memory for each element. | [#895](https://github.com/rs/zerolog/pull/895) |

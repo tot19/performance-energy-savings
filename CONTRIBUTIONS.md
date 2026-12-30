@@ -1,8 +1,8 @@
 # Contributions
 
-[Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md)
+[Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**28 contributions across 17 projects** · 4 merged · 22 open for review · 2 drafts · 0 closed without merging
+**29 contributions across 18 projects** · 4 merged · 23 open for review · 2 drafts · 0 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -18,6 +18,7 @@ This register includes regression tests, accessibility improvements and other wo
 | coveragepy/coveragepy | [#2487: Expose coverage status on HTML line numbers for screen readers](https://github.com/coveragepy/coveragepy/pull/2487) | open | Awaiting merge | unverified |
 | danger/danger-js | [#1580: Preserve nonzero subprocess exit codes when reporting failures](https://github.com/danger/danger-js/pull/1580) | open | Awaiting merge | unverified |
 | danger/danger-js | [#1581: Use the reviewed Bitbucket Server head in the comment footer](https://github.com/danger/danger-js/pull/1581) | open | Awaiting merge | unverified |
+| editorconfig-checker/editorconfig-checker | [#691: feat: add JUnit XML reports for checked files](https://github.com/editorconfig-checker/editorconfig-checker/pull/691) | open | Awaiting merge | unverified |
 | gofiber/fiber | [#5305: 🧹 chore: skip repeated target processing for redirects without captures](https://github.com/gofiber/fiber/pull/5305) | open | Awaiting merge | unverified |
 | govex-go/govex | [#478: perf(cli): skip formatting discarded Go in govex check](https://github.com/govex-go/govex/pull/478) | merged | Absent from [v0.4.0](https://github.com/govex-go/govex/releases/tag/v0.4.0) | unverified |
 | hslee16/Archy | [#2097: perf(check): reuse the layer graph for derived contracts](https://github.com/hslee16/Archy/pull/2097) | merged | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | unverified |

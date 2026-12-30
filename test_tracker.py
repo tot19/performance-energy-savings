@@ -37,6 +37,20 @@ class TrackerTests(unittest.TestCase):
         for name in tracker.TEMPLATE:
             self.assertTrue((self.root / name).is_file())
 
+    def test_reports_are_optional_and_separate_from_pr_counts(self):
+        reports = self.root / "REPORTS.md"
+        register = self.root / "CONTRIBUTIONS.md"
+        self.assertFalse(reports.exists())
+        self.assertNotIn("REPORTS.md", register.read_text())
+        reports.write_text("[Contributions](CONTRIBUTIONS.md)")
+        tracker.update(self.root, check=False)
+        self.assertIn("[Issue reports](REPORTS.md)", register.read_text())
+        self.assertIn("0 contributions", register.read_text())
+        self.assertEqual(reports.read_text(), "[Contributions](CONTRIBUTIONS.md)")
+        reports.write_text("[Broken](missing.md)")
+        with self.assertRaisesRegex(ValueError, "Broken link"):
+            tracker.update(self.root, check=True)
+
     def test_init_never_resets_existing_directory(self):
         self.source.write_text(json.dumps(self.data))
         with self.assertRaises(FileExistsError):

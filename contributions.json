@@ -108,6 +108,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "editorconfig-checker/editorconfig-checker#691": {
+    "title": "feat: add JUnit XML reports for checked files",
+    "pull_request": "https://github.com/editorconfig-checker/editorconfig-checker/pull/691",
+    "head_commit": "bc81ed0ff3ada36aa30ba4e05c7d5a2110b7ddae",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "gofiber/fiber#5305": {
     "title": "🧹 chore: skip repeated target processing for redirects without captures",
     "pull_request": "https://github.com/gofiber/fiber/pull/5305",
