@@ -177,6 +177,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "emilk/egui#9416": {
+    "title": "Skip edge normalization for axis-aligned rectangles with square corners",
+    "pull_request": "https://github.com/emilk/egui/pull/9416",
+    "head_commit": "3b390f607358723570ffae4503e927bd1d5ffdee",
+    "status": "draft",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "gofiber/fiber#5305": {
     "title": "🧹 chore: skip repeated target processing for redirects without captures",
     "pull_request": "https://github.com/gofiber/fiber/pull/5305",
