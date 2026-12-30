@@ -452,6 +452,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "sharkdp/bat#4403": {
+    "title": "Skip word-break scanning for printable ASCII lines that fit",
+    "pull_request": "https://github.com/sharkdp/bat/pull/4403",
+    "head_commit": "8db0dd4c4a31d0936f0acf983782d2964115a7bb",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "sveltejs/language-tools#3381": {
     "title": "feat: offer `$state` quick fixes for `non_reactive_update`",
     "pull_request": "https://github.com/sveltejs/language-tools/pull/3381",
