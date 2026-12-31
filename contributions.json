@@ -234,6 +234,15 @@
       }
     ]
   },
+  "gofiber/fiber#5329": {
+    "title": "🧹 chore: skip capture extraction for fixed rewrite rules",
+    "pull_request": "https://github.com/gofiber/fiber/pull/5329",
+    "head_commit": "d813199822e68d5f99729861592ebce46e7f914c",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "govex-go/govex#478": {
     "title": "perf(cli): skip formatting discarded Go in govex check",
     "pull_request": "https://github.com/govex-go/govex/pull/478",
