@@ -496,5 +496,14 @@
     "merge_commit": null,
     "release": null,
     "deployment": "unverified"
+  },
+  "tokio-rs/tokio#9022": {
+    "title": "rt: wake idle blocking workers after releasing the queue lock",
+    "pull_request": "https://github.com/tokio-rs/tokio/pull/9022",
+    "head_commit": "f026a4e8fc6b42ae332567fcb6c02ee878c7be85",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
   }
 }
