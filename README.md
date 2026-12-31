@@ -20,4 +20,4 @@ We track each fix from release to real use. To credit savings, we need a verifie
 
 CPU time alone cannot tell us how much electricity a workload saved. [See controls, sample sizes and limits](EVIDENCE.md).
 
-[44 contributions across 23 projects](CONTRIBUTIONS.md) · [Apache-2.0](LICENSE)
+[45 contributions across 23 projects](CONTRIBUTIONS.md) · [Apache-2.0](LICENSE)
