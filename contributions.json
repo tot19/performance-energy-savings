@@ -114,6 +114,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "cython/cython#8318": {
+    "title": "Let the C compiler inline bytes.startswith() and endswith() with a literal",
+    "pull_request": "https://github.com/cython/cython/pull/8318",
+    "head_commit": "8f5fbdebf3a4af75ad78dad660178c64ed1ee32e",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "danger/danger-js#1580": {
     "title": "Preserve nonzero subprocess exit codes when reporting failures",
     "pull_request": "https://github.com/danger/danger-js/pull/1580",
