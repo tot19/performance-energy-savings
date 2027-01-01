@@ -514,6 +514,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "rust-itertools/itertools#1185": {
+    "title": "Specialize Zip::fold for multizip",
+    "pull_request": "https://github.com/rust-itertools/itertools/pull/1185",
+    "head_commit": "7fb76ff178cb56ac14d1bbce829081bfaff2f28f",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "rust-lang/cc-rs#2224": {
     "title": "feat: explain missing target headers when cross-compiling with GCC",
     "pull_request": "https://github.com/rust-lang/cc-rs/pull/2224",
