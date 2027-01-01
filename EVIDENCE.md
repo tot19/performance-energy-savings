@@ -4,7 +4,7 @@
 
 **0 MWh credited · Actual savings unknown**
 
-We have workload measurements for 7 merged changes and verified release inclusion for 2 changes. Deployment, execution frequency and net electricity use remain unverified. Modeled potential and metered net savings are both unknown.
+We have workload measurements for 7 merged changes and verified release inclusion for 4 changes. Deployment, execution frequency and net electricity use remain unverified. Modeled potential and metered net savings are both unknown.
 
 Each link leads to the upstream measurements. Times are medians for the same operation before and after the change. A negative change means the operation used less CPU time.
 

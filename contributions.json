@@ -127,18 +127,30 @@
     "title": "Preserve nonzero subprocess exit codes when reporting failures",
     "pull_request": "https://github.com/danger/danger-js/pull/1580",
     "head_commit": "f7b5f2e893187ae4459d5d7421fc166a8e581c83",
-    "status": "open",
-    "merge_commit": null,
-    "release": null,
+    "status": "merged",
+    "merge_commit": "eb779b168bd103c0452d7b18080e41654d336fa6",
+    "release": {
+      "tag": "14.3.0",
+      "included": true,
+      "url": "https://github.com/danger/danger-js/releases/tag/14.3.0",
+      "tag_commit": "a6101322cd56f11a1cfbadf7631ab2b883619f43",
+      "comparison": "https://github.com/danger/danger-js/compare/eb779b168bd103c0452d7b18080e41654d336fa6...a6101322cd56f11a1cfbadf7631ab2b883619f43"
+    },
     "deployment": "unverified"
   },
   "danger/danger-js#1581": {
     "title": "Use the reviewed Bitbucket Server head in the comment footer",
     "pull_request": "https://github.com/danger/danger-js/pull/1581",
     "head_commit": "4b5d725272e1bec212e5255aa3939ad3ab0d3b47",
-    "status": "open",
-    "merge_commit": null,
-    "release": null,
+    "status": "merged",
+    "merge_commit": "ae7b7fa9e1184b4d7ac04b6f6f639ac8c214206d",
+    "release": {
+      "tag": "14.3.0",
+      "included": true,
+      "url": "https://github.com/danger/danger-js/releases/tag/14.3.0",
+      "tag_commit": "a6101322cd56f11a1cfbadf7631ab2b883619f43",
+      "comparison": "https://github.com/danger/danger-js/compare/ae7b7fa9e1184b4d7ac04b6f6f639ac8c214206d...a6101322cd56f11a1cfbadf7631ab2b883619f43"
+    },
     "deployment": "unverified"
   },
   "editorconfig-checker/editorconfig-checker#691": {

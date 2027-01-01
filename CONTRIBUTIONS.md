@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**45 contributions across 23 projects** · 9 merged · 30 open for review · 5 drafts · 1 closed without merging
+**45 contributions across 23 projects** · 11 merged · 28 open for review · 5 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -19,8 +19,8 @@ This register includes regression tests, accessibility improvements and other wo
 | cython/cython | [#8314: Reserve space for list comprehensions over a known range](https://github.com/cython/cython/pull/8314) | open | Awaiting merge | unverified |
 | cython/cython | [#8315: Convert only the selected elements of numeric C++ vector slices](https://github.com/cython/cython/pull/8315) | open | Awaiting merge | unverified |
 | cython/cython | [#8318: Let the C compiler inline bytes.startswith() and endswith() with a literal](https://github.com/cython/cython/pull/8318) | open | Awaiting merge | unverified |
-| danger/danger-js | [#1580: Preserve nonzero subprocess exit codes when reporting failures](https://github.com/danger/danger-js/pull/1580) | open | Awaiting merge | unverified |
-| danger/danger-js | [#1581: Use the reviewed Bitbucket Server head in the comment footer](https://github.com/danger/danger-js/pull/1581) | open | Awaiting merge | unverified |
+| danger/danger-js | [#1580: Preserve nonzero subprocess exit codes when reporting failures](https://github.com/danger/danger-js/pull/1580) | merged | [14.3.0](https://github.com/danger/danger-js/releases/tag/14.3.0) | unverified |
+| danger/danger-js | [#1581: Use the reviewed Bitbucket Server head in the comment footer](https://github.com/danger/danger-js/pull/1581) | merged | [14.3.0](https://github.com/danger/danger-js/releases/tag/14.3.0) | unverified |
 | editorconfig-checker/editorconfig-checker | [#691: feat: add JUnit XML reports for checked files](https://github.com/editorconfig-checker/editorconfig-checker/pull/691) | open | Awaiting merge | unverified |
 | editorconfig-checker/editorconfig-checker | [#693: feat: filter checked files with an Include pattern](https://github.com/editorconfig-checker/editorconfig-checker/pull/693) | open | Awaiting merge | unverified |
 | editorconfig-checker/editorconfig-checker | [#694: feat: check files with unstaged Git changes](https://github.com/editorconfig-checker/editorconfig-checker/pull/694) | open | Awaiting merge | unverified |

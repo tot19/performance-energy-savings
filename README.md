@@ -4,7 +4,7 @@ We help maintainers remove repeated work from open-source software and track how
 
 **0 MWh credited · Actual savings unknown**
 
-![7 merged changes with benchmarks, 2 changes released. Workload use and net electricity savings remain unknown.](impact.svg)
+![7 merged changes with benchmarks, 4 changes released. Workload use and net electricity savings remain unknown.](impact.svg)
 
 **[Start your own tracker →](START.md)** · [Impact & benchmarks](EVIDENCE.md) · [Contributions](CONTRIBUTIONS.md) · [Methodology](METHOD.md) · [Releases](RELEASES.md)
 
