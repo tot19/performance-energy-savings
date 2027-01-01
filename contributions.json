@@ -545,6 +545,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "rust-itertools/itertools#1188": {
+    "title": "Skip buffer checks for the active group in chunk_by and chunks",
+    "pull_request": "https://github.com/rust-itertools/itertools/pull/1188",
+    "head_commit": "35d52d1b394322408c1973f490af7b34a69e840b",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "rust-lang/cc-rs#2224": {
     "title": "feat: explain missing target headers when cross-compiling with GCC",
     "pull_request": "https://github.com/rust-lang/cc-rs/pull/2224",
