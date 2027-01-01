@@ -523,6 +523,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "rust-itertools/itertools#1186": {
+    "title": "Specialize fold for buffered combinations",
+    "pull_request": "https://github.com/rust-itertools/itertools/pull/1186",
+    "head_commit": "24464b7a2a680fd8054d549e297d86ff2cbcc39c",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "rust-lang/cc-rs#2224": {
     "title": "feat: explain missing target headers when cross-compiling with GCC",
     "pull_request": "https://github.com/rust-lang/cc-rs/pull/2224",

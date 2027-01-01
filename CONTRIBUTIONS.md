@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**46 contributions across 24 projects** · 11 merged · 29 open for review · 5 drafts · 1 closed without merging
+**47 contributions across 24 projects** · 11 merged · 30 open for review · 5 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -47,6 +47,7 @@ This register includes regression tests, accessibility improvements and other wo
 | psf/black | [#6012: Test root-anchored force-exclude when formatting a nested package](https://github.com/psf/black/pull/6012) | open | Awaiting merge | unverified |
 | reviewdog/reviewdog | [#3088: cli: exit with code 2 for invalid reporter, format, and diff options](https://github.com/reviewdog/reviewdog/pull/3088) | open | Awaiting merge | unverified |
 | rust-itertools/itertools | [#1185: Specialize Zip::fold for multizip](https://github.com/rust-itertools/itertools/pull/1185) | open | Awaiting merge | unverified |
+| rust-itertools/itertools | [#1186: Specialize fold for buffered combinations](https://github.com/rust-itertools/itertools/pull/1186) | open | Awaiting merge | unverified |
 | rust-lang/cc-rs | [#2224: feat: explain missing target headers when cross-compiling with GCC](https://github.com/rust-lang/cc-rs/pull/2224) | merged | Absent from [cc-v1.16.0](https://github.com/rust-lang/cc-rs/releases/tag/cc-v1.16.0) | unverified |
 | sharkdp/bat | [#4373: Speed up escape sequence searches in long ASCII text](https://github.com/sharkdp/bat/pull/4373) | open | Awaiting merge | unverified |
 | sharkdp/bat | [#4403: Skip word-break scanning for printable ASCII lines that fit](https://github.com/sharkdp/bat/pull/4403) | open | Awaiting merge | unverified |
