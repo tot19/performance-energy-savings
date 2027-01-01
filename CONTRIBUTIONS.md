@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**45 contributions across 23 projects** · 7 merged · 32 open for review · 5 drafts · 1 closed without merging
+**45 contributions across 23 projects** · 9 merged · 30 open for review · 5 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -28,8 +28,8 @@ This register includes regression tests, accessibility improvements and other wo
 | emilk/egui | [#9415: Speed up tessellation of thin anti-aliased lines](https://github.com/emilk/egui/pull/9415) | draft | Awaiting merge | unverified |
 | emilk/egui | [#9416: Skip edge normalization for axis-aligned rectangles with square corners](https://github.com/emilk/egui/pull/9416) | draft | Awaiting merge | unverified |
 | gofiber/fiber | [#5305: 🧹 chore: skip repeated target processing for redirects without captures](https://github.com/gofiber/fiber/pull/5305) | merged | Absent from [v3.8.0](https://github.com/gofiber/fiber/releases/tag/v3.8.0) | unverified |
-| gofiber/fiber | [#5329: 🧹 chore: skip capture extraction for fixed rewrite rules](https://github.com/gofiber/fiber/pull/5329) | open | Awaiting merge | unverified |
-| gofiber/fiber | [#5330: 🧹 chore: match literal domains without splitting the host](https://github.com/gofiber/fiber/pull/5330) | open | Awaiting merge | unverified |
+| gofiber/fiber | [#5329: 🧹 chore: skip capture extraction for fixed rewrite rules](https://github.com/gofiber/fiber/pull/5329) | merged | Absent from [v3.8.0](https://github.com/gofiber/fiber/releases/tag/v3.8.0) | unverified |
+| gofiber/fiber | [#5330: 🧹 chore: match literal domains without splitting the host](https://github.com/gofiber/fiber/pull/5330) | merged | Absent from [v3.8.0](https://github.com/gofiber/fiber/releases/tag/v3.8.0) | unverified |
 | govex-go/govex | [#478: perf(cli): skip formatting discarded Go in govex check](https://github.com/govex-go/govex/pull/478) | merged | Absent from [v0.4.0](https://github.com/govex-go/govex/releases/tag/v0.4.0) | unverified |
 | hslee16/Archy | [#2097: perf(check): reuse the layer graph for derived contracts](https://github.com/hslee16/Archy/pull/2097) | merged | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | unverified |
 | hslee16/Archy | [#2098: perf(simulate): reuse the CLI scan for module moves](https://github.com/hslee16/Archy/pull/2098) | merged | [v0.73.0](https://github.com/hslee16/Archy/releases/tag/v0.73.0) | unverified |

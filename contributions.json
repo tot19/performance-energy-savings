@@ -238,19 +238,57 @@
     "title": "🧹 chore: skip capture extraction for fixed rewrite rules",
     "pull_request": "https://github.com/gofiber/fiber/pull/5329",
     "head_commit": "d813199822e68d5f99729861592ebce46e7f914c",
-    "status": "open",
-    "merge_commit": null,
-    "release": null,
-    "deployment": "unverified"
+    "status": "merged",
+    "merge_commit": "04117b7aa867ac3b1684af4b0037df369912056a",
+    "release": {
+      "tag": "v3.8.0",
+      "included": false,
+      "url": "https://github.com/gofiber/fiber/releases/tag/v3.8.0",
+      "tag_commit": "21e75bb1ddac05b2b0988fd5edb44af001d14ca5",
+      "comparison": "https://github.com/gofiber/fiber/compare/04117b7aa867ac3b1684af4b0037df369912056a...21e75bb1ddac05b2b0988fd5edb44af001d14ca5"
+    },
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "Fixed rewrite of the root path in a single-rule GET handler",
+        "measured_pairs": 22,
+        "median_cpu_time": {
+          "unit": "ns",
+          "before": 465,
+          "after": 337,
+          "reduction_percent": 27.5
+        },
+        "limitations": "In 44 pairs with a longer list, the first wildcard cost 17 ns more. Rule order matters."
+      }
+    ]
   },
   "gofiber/fiber#5330": {
     "title": "🧹 chore: match literal domains without splitting the host",
     "pull_request": "https://github.com/gofiber/fiber/pull/5330",
     "head_commit": "96cdd2abbfde7316d97a39fba26ba098b36521f1",
-    "status": "open",
-    "merge_commit": null,
-    "release": null,
-    "deployment": "unverified"
+    "status": "merged",
+    "merge_commit": "8bb6dfc11d17aea3b6a1512bc522205cdc149d51",
+    "release": {
+      "tag": "v3.8.0",
+      "included": false,
+      "url": "https://github.com/gofiber/fiber/releases/tag/v3.8.0",
+      "tag_commit": "21e75bb1ddac05b2b0988fd5edb44af001d14ca5",
+      "comparison": "https://github.com/gofiber/fiber/compare/8bb6dfc11d17aea3b6a1512bc522205cdc149d51...21e75bb1ddac05b2b0988fd5edb44af001d14ca5"
+    },
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "In-process GET matching api.example.com",
+        "measured_pairs": 44,
+        "median_cpu_time": {
+          "unit": "ns",
+          "before": 441,
+          "after": 335,
+          "reduction_percent": 24.0
+        },
+        "limitations": "No network I/O. A separate test binary showed 9 ns more CPU for requests without domains."
+      }
+    ]
   },
   "govex-go/govex#478": {
     "title": "perf(cli): skip formatting discarded Go in govex check",
