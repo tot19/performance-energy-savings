@@ -569,6 +569,15 @@
     },
     "deployment": "unverified"
   },
+  "rust-ndarray/ndarray#1644": {
+    "title": "Speed up accumulate_axis_inplace on contiguous last-axis lanes",
+    "pull_request": "https://github.com/rust-ndarray/ndarray/pull/1644",
+    "head_commit": "784f6e483f7b84a0594e9570f2d2e64d8fb05924",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "sharkdp/bat#4373": {
     "title": "Speed up escape sequence searches in long ASCII text",
     "pull_request": "https://github.com/sharkdp/bat/pull/4373",
