@@ -518,10 +518,23 @@
     "title": "Specialize Zip::fold for multizip",
     "pull_request": "https://github.com/rust-itertools/itertools/pull/1185",
     "head_commit": "7fb76ff178cb56ac14d1bbce829081bfaff2f28f",
-    "status": "open",
-    "merge_commit": null,
+    "status": "merged",
+    "merge_commit": "569ed37062da7014e65529bb5cf582f69b457950",
     "release": null,
-    "deployment": "unverified"
+    "deployment": "unverified",
+    "measurements": [
+      {
+        "workload": "128×128 planar RGB to luma, three planes of borrowed rows",
+        "measured_pairs": 26,
+        "median_cpu_time": {
+          "unit": "µs",
+          "before": 78.34,
+          "after": 51.57,
+          "reduction_percent": 34.2
+        },
+        "limitations": "Per tile on itertools 0.16.0 with the patch. Allocations matched. Contiguous slices and chaining only the second plane showed no clear benefit. The latest tag checked, v0.16.1, predates the merge."
+      }
+    ]
   },
   "rust-itertools/itertools#1186": {
     "title": "Specialize fold for buffered combinations",

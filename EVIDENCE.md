@@ -4,7 +4,7 @@
 
 **0 MWh credited · Actual savings unknown**
 
-We have workload measurements for 7 merged changes and verified release inclusion for 4 changes. Deployment, execution frequency and net electricity use remain unverified. Modeled potential and metered net savings are both unknown.
+We have workload measurements for 8 merged changes and verified release inclusion for 4 changes. Deployment, execution frequency and net electricity use remain unverified. Modeled potential and metered net savings are both unknown.
 
 Each link leads to the upstream measurements. Times are medians for the same operation before and after the change. A negative change means the operation used less CPU time.
 
@@ -19,3 +19,4 @@ Each link leads to the upstream measurements. Times are medians for the same ope
 | [govex #478](https://github.com/govex-go/govex/pull/478) | Icons CLI check, 2,200 files | 5,136.28 → 3,850.66 ms (−25.0%) | 28 | Includes startup and exit. Retained heap was not measured. |
 | [Archy #2097](https://github.com/hslee16/Archy/pull/2097) | Django 5.2.9 CLI check with contracts | 8.949 → 5.072 s (−43.33%) | 12 | Standalone control timings varied on a shared host. |
 | [Archy #2098](https://github.com/hslee16/Archy/pull/2098) | Django CLI module move | 12.216 → 8.36 s (−31.57%) | 10 | Add-only calls may cost slightly more. No MCP speedup established. |
+| [itertools #1185](https://github.com/rust-itertools/itertools/pull/1185) | 128×128 planar RGB to luma, three planes of borrowed rows | 78.34 → 51.57 µs (−34.2%) | 26 | Per tile on itertools 0.16.0 with the patch. Allocations matched. Contiguous slices and chaining only the second plane showed no clear benefit. The latest tag checked, v0.16.1, predates the merge. |
