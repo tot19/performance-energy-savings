@@ -27,7 +27,7 @@ All linked proposals below come from other contributors. Follow each link for th
 | [kin-openapi #1555](https://github.com/getkin/kin-openapi/issues/1555) | Conversion to OpenAPI 3 makes a required upload optional. | [#1557](https://github.com/getkin/kin-openapi/pull/1557) |
 | [kin-openapi #1561](https://github.com/getkin/kin-openapi/issues/1561) | Request validation writes an object filter default in Go map syntax or skips it when another query parameter is present. | None verified |
 | [Lip Gloss #838](https://github.com/charmbracelet/lipgloss/issues/838) | Filtered tables scan from the first row for every cell. | [#841](https://github.com/charmbracelet/lipgloss/pull/841) |
-| [Mongoose #17033](https://github.com/Automattic/mongoose/issues/17033) | Hydrating undeclared top-level fields triggers repeated checks for parent paths. | None verified |
+| [Mongoose #17033](https://github.com/Automattic/mongoose/issues/17033) | Hydrating undeclared top-level fields triggers repeated checks for parent paths. | [#17036](https://github.com/Automattic/mongoose/pull/17036) |
 | [rueidis #1117](https://github.com/redis/rueidis/issues/1117) | Cached GET and MGET can confuse nil and WRONGTYPE for a hash. | None verified |
 | [tox #4862](https://github.com/tox-dev/tox/issues/4862) | Adding a dependency group can break an earlier version constraint. | [#4863](https://github.com/tox-dev/tox/pull/4863) |
 | [zerolog #894](https://github.com/rs/zerolog/issues/894) | Logging an array of objects allocates memory for each element. | [#895](https://github.com/rs/zerolog/pull/895) |
