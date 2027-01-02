@@ -207,6 +207,15 @@
     "release": null,
     "deployment": "unverified"
   },
+  "emscripten-core/emscripten#28776": {
+    "title": "FS - Skip redundant path normalization in lookupPath. NFC",
+    "pull_request": "https://github.com/emscripten-core/emscripten/pull/28776",
+    "head_commit": "3487326070fd2f4a02616ce846e8a11a3bef5036",
+    "status": "open",
+    "merge_commit": null,
+    "release": null,
+    "deployment": "unverified"
+  },
   "gofiber/fiber#5305": {
     "title": "🧹 chore: skip repeated target processing for redirects without captures",
     "pull_request": "https://github.com/gofiber/fiber/pull/5305",

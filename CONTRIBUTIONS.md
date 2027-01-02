@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Public register as JSON](contributions.json) · [Release checks](RELEASES.md) · [Issue reports](REPORTS.md)
 
-**49 contributions across 25 projects** · 12 merged · 31 open for review · 5 drafts · 1 closed without merging
+**50 contributions across 26 projects** · 12 merged · 32 open for review · 5 drafts · 1 closed without merging
 
 This register includes regression tests, accessibility improvements and other work with no performance claim. Submission and merge counts carry no electricity credit. The JSON register includes exact head and merge commits.
 
@@ -27,6 +27,7 @@ This register includes regression tests, accessibility improvements and other wo
 | emilk/egui | [#9414: Skip mesh bounds scans when the first vertex is inside the clip rectangle](https://github.com/emilk/egui/pull/9414) | draft | Awaiting merge | unverified |
 | emilk/egui | [#9415: Speed up tessellation of thin anti-aliased lines](https://github.com/emilk/egui/pull/9415) | draft | Awaiting merge | unverified |
 | emilk/egui | [#9416: Skip edge normalization for axis-aligned rectangles with square corners](https://github.com/emilk/egui/pull/9416) | draft | Awaiting merge | unverified |
+| emscripten-core/emscripten | [#28776: FS - Skip redundant path normalization in lookupPath. NFC](https://github.com/emscripten-core/emscripten/pull/28776) | open | Awaiting merge | unverified |
 | gofiber/fiber | [#5305: 🧹 chore: skip repeated target processing for redirects without captures](https://github.com/gofiber/fiber/pull/5305) | merged | Absent from [v3.8.0](https://github.com/gofiber/fiber/releases/tag/v3.8.0) | unverified |
 | gofiber/fiber | [#5329: 🧹 chore: skip capture extraction for fixed rewrite rules](https://github.com/gofiber/fiber/pull/5329) | merged | Absent from [v3.8.0](https://github.com/gofiber/fiber/releases/tag/v3.8.0) | unverified |
 | gofiber/fiber | [#5330: 🧹 chore: match literal domains without splitting the host](https://github.com/gofiber/fiber/pull/5330) | merged | Absent from [v3.8.0](https://github.com/gofiber/fiber/releases/tag/v3.8.0) | unverified |
