@@ -454,7 +454,7 @@
   "markedjs/marked#4629": {
     "title": "perf: skip the multiline search for simple backtick fences",
     "pull_request": "https://github.com/markedjs/marked/pull/4629",
-    "head_commit": "e70dac22bb1b5c14269f8a27ddef88883a20c474",
+    "head_commit": "26e53f22dbb69b6718b1bc411224e6a495e0cbdd",
     "status": "open",
     "merge_commit": null,
     "release": null,
